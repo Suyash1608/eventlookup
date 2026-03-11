@@ -1,8 +1,17 @@
-/bin/
-/*.class
+# Maven build folder
+/target/
+
+# Eclipse project files
 .project
 .classpath
 .settings/
+
+# Compiled classes
+*.class
+
+# Logs and temporary files
 *.log
 *.tmp
+
+# JavaFX jars if kept in lib
 *.jar
