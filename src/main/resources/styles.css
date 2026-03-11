@@ -1,0 +1,55 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f5f7fb;
+}
+.text-field {
+    -fx-font-size: 15px;
+    -fx-padding: 10 12;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-background-color: white;
+    -fx-border-color: #dfe3ee;
+}
+.text-field:focused {
+    -fx-border-color: #5c7cff;
+}
+.result-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 14;
+    -fx-border-radius: 12;
+    -fx-border-color: #e8ebf3;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08),10,0,0,3);
+}
+.result-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.16),14,0,0,5);
+}
+.code-badge {
+    -fx-background-color: linear-gradient(to bottom right, #5c7cff, #7a5cff);
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 12;
+    -fx-background-radius: 6;
+}
+.title-text {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.desc-title {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6b7280;
+}
+.desc-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2f3240;
+}
+.button {
+    -fx-background-color: #5c7cff;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 6 12;
+}
+.button:hover {
+    -fx-background-color: #7a5cff;
+}
